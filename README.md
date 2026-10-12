@@ -1,6 +1,6 @@
 # Hey, I'm Surya Pratap Singh 👋
 
-I'm a 3rd-year IT student who builds full-stack web apps — the kind that actually work end-to-end, not just look good in a Figma file.
+I'm a 4th-year IT student who builds full-stack web apps — the kind that actually work end-to-end, not just look good in a Figma file.
 
 Right now I'm deep in the MERN stack, exploring cloud infrastructure (AWS & GCP), and always looking for interesting problems to solve.
 
