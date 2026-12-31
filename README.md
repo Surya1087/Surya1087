@@ -1,37 +1,148 @@
-# Hey, I'm Surya Pratap Singh 👋
+<div align="center">
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>DEVELOPER PROFILE &nbsp;·&nbsp; <a href="https://github.com/Surya1087">@Surya1087</a> &nbsp;·&nbsp; Pune, India</sub></p>
+<h1>Surya Pratap Singh</h1>
+<h2>AI/ML &amp; Full-Stack Developer</h2>
+<p>I’m a final-year IT student. I build web apps that let people check an AI answer against a PDF or see why a model flagged a customer.</p>
+<p><strong>🟢 Open to remote internships and freelance work</strong></p>
+<p><a href="https://surya-pratap-singh-portfolio-woad.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/surya6d6/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:suryaujjain8@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://github.com/Surya1087?tab=repositories">Repositories</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<a href="https://surya-pratap-singh-portfolio-woad.vercel.app/"><img src="https://avatars.githubusercontent.com/u/98077479?v=4" width="180" alt="Surya Pratap Singh" /></a>
+</td>
+</tr>
+</table>
+</div>
 
-I'm a 4th-year IT student who builds full-stack web apps — the kind that actually work end-to-end, not just look good in a Figma file.
+## Background
 
-Right now I'm deep in the MERN stack, exploring cloud infrastructure (AWS & GCP), and always looking for interesting problems to solve.
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
+<h3>Education</h3>
+<p><strong>B.E. in Information Technology</strong><br />Dr. D. Y. Patil Institute of Technology, Pune</p>
+<sub>2023–2027 · CGPA 8.80/10</sub>
+</td>
+<td width="34%" valign="top">
+<h3>Experience</h3>
+<p><strong>Data Science Intern</strong><br />Prodigy Infotech</p>
+<p>Compared five churn models and built a Streamlit dashboard.</p>
+<sub>Jan–Feb 2026</sub>
+</td>
+<td width="33%" valign="top">
+<h3>Certifications</h3>
+<p><strong>NPTEL</strong><br />Cloud Computing</p>
+<p><strong>Anthropic</strong><br />Claude 101 · AI Fluency</p>
+</td>
+</tr>
+</table>
 
-Open to **remote internships**, **freelance projects**, and **open-source collabs**.  
-📬 suryaujjain8@gmail.com 
+## Proof at a glance
 
----
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong><a href="https://github.com/Surya1087/Leetcode">220+</a></strong><br /><sub>LeetCode problems</sub></td>
+<td width="25%" align="center"><strong><a href="https://github.com/Surya1087/PolicyLens/tree/main/data">11</a></strong><br /><sub>PolicyLens sample brochures</sub></td>
+<td width="25%" align="center"><strong><a href="https://github.com/Surya1087/customer-churn-prediction-analytics">7,043</a></strong><br /><sub>Telecom customer records</sub></td>
+<td width="25%" align="center"><strong><a href="https://github.com/Surya1087/customer-churn-prediction-analytics/blob/main/models/metrics.json">0.850</a></strong><br /><sub>Mean ROC-AUC in cross-validation</sub></td>
+</tr>
+</table>
 
-## 🚀 Featured Projects
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=surya1087&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98077479%3Fu%3Dec82b1d982542e24d4910e82437d607d4d427fcb%26v%3D4&amp;v=recruiter-stats-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=surya1087&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98077479%3Fu%3Dec82b1d982542e24d4910e82437d607d4d427fcb%26v%3D4&amp;v=recruiter-stats-1&amp;mode=dark" width="100%" alt="GitHub statistics for Surya Pratap Singh" />
+</picture>
+</p>
 
-### [Workit](https://github.com/Surya1087/Workit) — Gig Economy Platform
-A platform connecting freelancers with clients. Built with real-time chat, JWT auth, and a clean UX designed for how people actually work today.
+## Selected work
 
-**Stack:** React · Node.js · MongoDB · Socket.io · JWT · Tailwind CSS · Render
+<table width="100%">
+<tr>
+<td width="58%" valign="middle">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=surya1087&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98077479%3Fu%3Dec82b1d982542e24d4910e82437d607d4d427fcb%26v%3D4&amp;repos=surya1087%2FPolicyLens%2Csurya1087%2FWorkit%2Csurya1087%2Fcustomer-churn-prediction-analytics%2Csurya1087%2FRAG-Book-Assistant&amp;v=recruiter-projects-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=surya1087&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98077479%3Fu%3Dec82b1d982542e24d4910e82437d607d4d427fcb%26v%3D4&amp;repos=surya1087%2FPolicyLens%2Csurya1087%2FWorkit%2Csurya1087%2Fcustomer-churn-prediction-analytics%2Csurya1087%2FRAG-Book-Assistant&amp;v=recruiter-projects-1&amp;mode=dark" width="100%" alt="PolicyLens, Workit, Customer Churn and RAG Book Assistant" />
+</picture>
+</td>
+<td width="42%" valign="middle">
+<h3><a href="https://github.com/Surya1087/PolicyLens">PolicyLens</a></h3>
+<p><em>How much room rent does my policy cover?</em> PolicyLens finds the limit and cites the exact PDF page so the reader can check the wording.</p>
+<p><sub>Python · Streamlit · BM25 · MiniLM</sub></p>
+<p><a href="https://github.com/Surya1087/PolicyLens#try-it-with-a-sample">Follow the sample question →</a></p>
+</td>
+</tr>
+</table>
 
----
+<table width="100%">
+<tr>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Surya1087/Workit">Workit</a></h3>
+<p>Clients compare bids, chat with freelancers and approve work one milestone at a time.</p>
+<sub>React · Express · Node.js · MongoDB · Socket.IO</sub>
+</td>
+<td width="34%" valign="top">
+<h3><a href="https://github.com/Surya1087/customer-churn-prediction-analytics">Customer Churn</a></h3>
+<p>Lowering the alert threshold flagged 78 more customers who left and 133 more who stayed. <a href="https://github.com/Surya1087/customer-churn-prediction-analytics#held-out-results">See the trade-off.</a></p>
+<sub>Python · XGBoost · SHAP · SQL</sub>
+</td>
+<td width="33%" valign="top">
+<h3><a href="https://github.com/Surya1087/RAG-Book-Assistant">RAG Book Assistant</a></h3>
+<p>Ask questions across several books. The app finds relevant passages in the PDFs and passes them to Mistral.</p>
+<sub>Hugging Face · ChromaDB · Mistral</sub>
+</td>
+</tr>
+</table>
 
-## 🌐 Socials
+<p align="center"><a href="https://github.com/Surya1087/ECG-Arrhythmia-Classification">ECG classification</a> &nbsp;·&nbsp; <a href="https://github.com/Surya1087/ML-Projects">Deep learning labs</a> &nbsp;·&nbsp; <a href="https://github.com/Surya1087/PORTFOLIO">3D portfolio</a> &nbsp;·&nbsp; <a href="https://github.com/Surya1087/Leetcode">LeetCode</a> &nbsp;·&nbsp; <a href="https://github.com/Surya1087/DSA">GeeksforGeeks</a></p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/surya6d6) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/surya6d6) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/surya6d6) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:suryaujjain8@gmail.com)
+## Technical toolkit
 
----
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=surya1087&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98077479%3Fu%3Dec82b1d982542e24d4910e82437d607d4d427fcb%26v%3D4&amp;v=recruiter-stack-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=surya1087&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98077479%3Fu%3Dec82b1d982542e24d4910e82437d607d4d427fcb%26v%3D4&amp;v=recruiter-stack-1&amp;mode=dark" width="100%" alt="Language breakdown across my public repositories" />
+</picture>
+</p>
 
-## 💻 Tech Stack
+| Area | Tools I use |
+| :--- | :--- |
+| Languages | Python, JavaScript, TypeScript, C++, Java, SQL |
+| Machine learning | NumPy, pandas, scikit-learn, XGBoost, TensorFlow, SHAP |
+| NLP and retrieval | LangChain, LangGraph, Hugging Face, ChromaDB, BM25 |
+| Web development | React, Node.js, Express, Socket.IO, Tailwind CSS, Streamlit |
+| Data and deployment | MongoDB, MySQL, Firebase, Docker, GitHub Actions, Vercel, Render |
 
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=plastic&logo=socket.io&badgeColor=010101) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=plastic&logo=vite&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=plastic&logo=WordPress&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=plastic&logo=render&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=plastic&logo=githubactions&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=plastic&logo=cisco&logoColor=black)
+<details>
+<summary>More tools and coursework</summary>
+<p>HTML, CSS, Vite, Bootstrap, WordPress, Three.js, JWT, Git and Cisco networking. I’m also exploring AWS and Google Cloud.</p>
+</details>
 
----
+## Contribution activity
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=surya1087&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98077479%3Fu%3Dec82b1d982542e24d4910e82437d607d4d427fcb%26v%3D4&amp;v=recruiter-heatmap-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=surya1087&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98077479%3Fu%3Dec82b1d982542e24d4910e82437d607d4d427fcb%26v%3D4&amp;v=recruiter-heatmap-1&amp;mode=dark" width="100%" alt="My GitHub contributions over the past year" />
+</picture>
+</p>
 
+<hr />
 
-## 🏆 GitHub Trophies
+<table width="100%">
+<tr>
+<td width="62%" valign="middle">
+<h2>Get in touch</h2>
+<p>Have an internship, freelance project or open-source idea in mind? I’d love to hear about it.</p>
+</td>
+<td width="38%" valign="middle" align="right">
+<a href="mailto:suryaujjain8@gmail.com">suryaujjain8@gmail.com</a><br />
+<a href="https://www.linkedin.com/in/surya6d6/">LinkedIn</a> · <a href="https://surya-pratap-singh-portfolio-woad.vercel.app/">Portfolio</a><br />
+<a href="https://x.com/surya6d6">X</a> · <a href="https://www.instagram.com/surya6d6/">Instagram</a>
+</td>
+</tr>
+</table>
 
-![](https://github-profile-trophy.vercel.app/?username=Surya1087&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+<p align="center"><sub>Surya Pratap Singh · Adapted from the <a href="https://www.gitskins.com/templates/recruiter">GitSkins recruiter template</a></sub></p>
