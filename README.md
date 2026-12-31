@@ -20,18 +20,18 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top">
+<td width="284" valign="top">
 <h3>Degree</h3>
 <p><strong>B.E. in IT</strong><br /><sub>Dr. D. Y. Patil Institute of Technology, Pune</sub></p>
 <sub>2023–2027 · CGPA 8.80/10</sub>
 </td>
-<td width="34%" valign="top">
+<td width="284" valign="top">
 <h3>Work</h3>
 <p><strong>Data Science Intern</strong><br /><sub>Prodigy Infotech</sub></p>
 <p><sub>Tested five churn models and built a Streamlit dashboard.</sub></p>
 <sub>Jan–Feb 2026</sub>
 </td>
-<td width="33%" valign="top">
+<td width="284" valign="top">
 <h3>Courses</h3>
 <p><strong>NPTEL</strong><br /><sub>Cloud Computing</sub></p>
 <p><strong>Anthropic</strong><br /><sub>Claude 101 · AI Fluency</sub></p>
@@ -78,17 +78,17 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top">
+<td width="284" valign="top">
 <h3><a href="https://github.com/Surya1087/Workit">Workit</a></h3>
-<p>Clients post gigs, review bids and use live chat to agree on each stage of the work.</p>
+<p>Clients post gigs, review bids and approve each stage of the work. Both sides can chat live.</p>
 <sub>React · Express · Node.js · MongoDB · Socket.IO</sub>
 </td>
-<td width="34%" valign="top">
+<td width="284" valign="top">
 <h3><a href="https://github.com/Surya1087/customer-churn-prediction-analytics">Telco Churn</a></h3>
-<p>A lower cutoff caught 78 more people who left but also flagged 133 more who stayed. <a href="https://github.com/Surya1087/customer-churn-prediction-analytics#held-out-results">See results.</a></p>
+<p>A lower cutoff flagged 78 more people who left and 133 more who stayed. <a href="https://github.com/Surya1087/customer-churn-prediction-analytics#held-out-results">See results.</a></p>
 <sub>Python · XGBoost · SHAP · SQL</sub>
 </td>
-<td width="33%" valign="top">
+<td width="284" valign="top">
 <h3><a href="https://github.com/Surya1087/RAG-Book-Assistant">Book Q&amp;A</a></h3>
 <p>Ask about several books at once. Mistral uses text from your PDFs to answer.</p>
 <sub>Hugging Face · ChromaDB · Mistral</sub>
@@ -112,12 +112,12 @@
 | Languages | Python, JavaScript, TypeScript, C++, Java, SQL |
 | Machine learning | NumPy, pandas, scikit-learn, XGBoost, TensorFlow, SHAP |
 | NLP and retrieval | LangChain, LangGraph, Hugging Face, ChromaDB, BM25 |
-| Web development | React, Node.js, Express, Socket.IO, Tailwind CSS, Streamlit |
+| Web development | React, Node.js, Express, Socket.IO, Tailwind CSS, Three.js, Vite, Streamlit |
 | Data and deployment | MongoDB, MySQL, Firebase, Docker, GitHub Actions, Vercel, Render |
 
 <details>
 <summary>More tools and coursework</summary>
-<p>HTML, CSS, Vite, Bootstrap, WordPress, Three.js, JWT, Git and Cisco networking. I’m also exploring AWS and Google Cloud.</p>
+<p>HTML, CSS, Bootstrap, WordPress, JWT, Git and Cisco networking. I’m also exploring AWS and Google Cloud.</p>
 </details>
 
 ## Contribution activity
@@ -133,12 +133,12 @@
 
 <table width="100%">
 <tr>
-<td width="62%" valign="middle">
+<td width="530" valign="middle">
 <h2>Get in touch</h2>
 <p>Have an internship, freelance project or open-source idea in mind? I’d love to hear about it.</p>
 </td>
-<td width="38%" valign="middle" align="right">
-<a href="mailto:suryaujjain8@gmail.com">suryaujjain8<wbr />@gmail.com</a><br />
+<td width="325" valign="middle" align="right">
+<a href="mailto:suryaujjain8@gmail.com"><sub>suryaujjain8@gmail.com</sub></a><br />
 <a href="https://www.linkedin.com/in/surya6d6/">LinkedIn</a> · <a href="https://surya-pratap-singh-portfolio-woad.vercel.app/">Portfolio</a><br />
 <a href="https://x.com/surya6d6">X</a> · <a href="https://www.instagram.com/surya6d6/">Instagram</a>
 </td>
