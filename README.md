@@ -5,7 +5,7 @@
 <p><sub>DEVELOPER PROFILE &nbsp;·&nbsp; <a href="https://github.com/Surya1087">@Surya1087</a> &nbsp;·&nbsp; Pune, India</sub></p>
 <h1>Surya Pratap Singh</h1>
 <h2>AI/ML &amp; Full-Stack Developer</h2>
-<p>I’m a final-year IT student. I build web apps that let people check an AI answer against a PDF or see why a model flagged a customer.</p>
+<p>I’m a final-year IT student. I build tools that let people check an AI answer against a PDF or see why a model flagged a customer as likely to leave.</p>
 <p><strong>🟢 Open to remote internships and freelance work</strong></p>
 <p><a href="https://surya-pratap-singh-portfolio-woad.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/surya6d6/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:suryaujjain8@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://github.com/Surya1087?tab=repositories">Repositories</a></p>
 </td>
@@ -43,10 +43,10 @@
 
 <table width="100%">
 <tr>
-<td width="25%" align="center"><strong><a href="https://github.com/Surya1087/Leetcode">220+</a></strong><br /><sub>LeetCode problems</sub></td>
-<td width="25%" align="center"><strong><a href="https://github.com/Surya1087/PolicyLens/tree/main/data">11</a></strong><br /><sub>PolicyLens sample brochures</sub></td>
-<td width="25%" align="center"><strong><a href="https://github.com/Surya1087/customer-churn-prediction-analytics">7,043</a></strong><br /><sub>Telecom customer records</sub></td>
-<td width="25%" align="center"><strong><a href="https://github.com/Surya1087/customer-churn-prediction-analytics/blob/main/models/metrics.json">0.850</a></strong><br /><sub>Mean ROC-AUC in cross-validation</sub></td>
+<td width="215" align="center"><strong><a href="https://github.com/Surya1087/Leetcode">220+</a></strong><br /><sub>LeetCode problems</sub></td>
+<td width="215" align="center"><strong><a href="https://github.com/Surya1087/PolicyLens/tree/main/data">11</a></strong><br /><sub>PolicyLens sample brochures</sub></td>
+<td width="215" align="center"><strong><a href="https://github.com/Surya1087/customer-churn-prediction-analytics">7,043</a></strong><br /><sub>Telecom customer records</sub></td>
+<td width="215" align="center"><strong><a href="https://github.com/Surya1087/customer-churn-prediction-analytics/blob/main/models/metrics.json">0.850</a></strong><br /><sub>Churn model ROC-AUC (5-fold CV)</sub></td>
 </tr>
 </table>
 
@@ -63,8 +63,8 @@
 <tr>
 <td width="58%" valign="middle">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=surya1087&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98077479%3Fu%3Dec82b1d982542e24d4910e82437d607d4d427fcb%26v%3D4&amp;repos=surya1087%2FPolicyLens%2Csurya1087%2FWorkit%2Csurya1087%2Fcustomer-churn-prediction-analytics%2Csurya1087%2FRAG-Book-Assistant&amp;v=recruiter-projects-1&amp;mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=surya1087&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F98077479%3Fu%3Dec82b1d982542e24d4910e82437d607d4d427fcb%26v%3D4&amp;repos=surya1087%2FPolicyLens%2Csurya1087%2FWorkit%2Csurya1087%2Fcustomer-churn-prediction-analytics%2Csurya1087%2FRAG-Book-Assistant&amp;v=recruiter-projects-1&amp;mode=dark" width="100%" alt="PolicyLens, Workit, Customer Churn and RAG Book Assistant" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/projects-light.svg" />
+  <img src="./assets/projects.svg" width="100%" alt="PolicyLens, Workit, Customer Churn and RAG Book Assistant" />
 </picture>
 </td>
 <td width="42%" valign="middle">
@@ -90,7 +90,7 @@
 </td>
 <td width="33%" valign="top">
 <h3><a href="https://github.com/Surya1087/RAG-Book-Assistant">RAG Book Assistant</a></h3>
-<p>Ask questions across several books. The app finds relevant passages in the PDFs and passes them to Mistral.</p>
+<p>Ask questions across several books. Mistral answers using passages the app retrieves from your PDFs.</p>
 <sub>Hugging Face · ChromaDB · Mistral</sub>
 </td>
 </tr>

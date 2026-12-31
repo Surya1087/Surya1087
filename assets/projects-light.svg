@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="482" viewBox="0 0 860 482" role="img" aria-labelledby="title description">
+  <title id="title">Selected projects by Surya Pratap Singh</title>
+  <desc id="description">PolicyLens searches insurance documents. Workit connects freelancers and clients. Customer Churn compares five models. RAG Book Assistant searches multiple PDF books.</desc>
+  <defs>
+    <linearGradient id="edge" x2="1" y2="1">
+      <stop stop-color="#519df4"/>
+      <stop offset=".52" stop-color="#38b999"/>
+      <stop offset="1" stop-color="#9e77ff"/>
+    </linearGradient>
+    <radialGradient id="blue" cx=".16" cy=".01" r=".63">
+      <stop stop-color="#397bd4" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#397bd4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violet" cx=".78" cy="1" r=".58">
+      <stop stop-color="#8546df" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#8546df" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1" y="1" width="858" height="480" rx="24" fill="#f6f9fe" stroke="url(#edge)" stroke-width="2"/>
+  <rect x="2" y="2" width="856" height="478" rx="23" fill="url(#blue)"/>
+  <rect x="2" y="2" width="856" height="478" rx="23" fill="url(#violet)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g transform="translate(24 24)">
+      <rect width="398" height="209" rx="17" fill="#ffffff" fill-opacity=".93" stroke="#c4d5ed" stroke-width="2"/>
+      <g transform="translate(24 18)" fill="none" stroke="#135fa8" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 31V4h16l7 7v8M23 4v8h8M13 17h9M13 22h4M30 30l6 6"/><circle cx="25" cy="25" r="7"/></g>
+      <text x="78" y="46" fill="#135fa8" font-size="20" font-weight="bold" letter-spacing="1.8">PDF SEARCH</text>
+      <text x="24" y="99" fill="#101e36" font-size="33" font-weight="bold">PolicyLens</text>
+      <text x="24" y="138" fill="#384d66" font-size="26">11 sample brochures</text>
+      <text x="24" y="181" fill="#135fa8" font-family="monospace" font-size="22">BM25 + MiniLM</text>
+    </g>
+    <g transform="translate(438 24)">
+      <rect width="398" height="209" rx="17" fill="#ffffff" fill-opacity=".93" stroke="#c4d5ed" stroke-width="2"/>
+      <g transform="translate(24 18)" fill="none" stroke="#087457" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="34" height="23" rx="4"/><path d="M14 11V8q0-3 3-3h6q3 0 3 3v3M3 19q17 7 34 0M20 21v5"/></g>
+      <text x="78" y="46" fill="#087457" font-size="20" font-weight="bold" letter-spacing="1.8">FULL STACK</text>
+      <text x="24" y="99" fill="#101e36" font-size="33" font-weight="bold">Workit</text>
+      <text x="24" y="138" fill="#384d66" font-size="26">Bids, chat and approvals</text>
+      <text x="24" y="181" fill="#087457" font-family="monospace" font-size="22">React + Node.js</text>
+    </g>
+    <g transform="translate(24 249)">
+      <rect width="398" height="209" rx="17" fill="#ffffff" fill-opacity=".93" stroke="#c4d5ed" stroke-width="2"/>
+      <g transform="translate(24 18)" fill="none" stroke="#853eb9" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5v30h31M11 28v-6M20 28V17M29 28V12M10 15l9-6 7 1 9-7"/></g>
+      <text x="78" y="46" fill="#853eb9" font-size="20" font-weight="bold" letter-spacing="1.8">DATA SCIENCE</text>
+      <text x="24" y="99" fill="#101e36" font-size="33" font-weight="bold">Customer Churn</text>
+      <text x="24" y="138" fill="#384d66" font-size="26">5 models compared</text>
+      <text x="24" y="181" fill="#853eb9" font-family="monospace" font-size="22">XGBoost + SHAP</text>
+    </g>
+    <g transform="translate(438 249)">
+      <rect width="398" height="209" rx="17" fill="#ffffff" fill-opacity=".93" stroke="#c4d5ed" stroke-width="2"/>
+      <g transform="translate(24 18)" fill="none" stroke="#ab4b08" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10Q11 5 3 7v24q8-2 17 3 9-5 17-3V7q-8-2-17 3v24M8 14l7 1M8 20l7 1M32 14l-7 1M32 20l-7 1"/></g>
+      <text x="78" y="46" fill="#ab4b08" font-size="20" font-weight="bold" letter-spacing="1.8">DOCUMENT Q&amp;A</text>
+      <text x="24" y="99" fill="#101e36" font-size="33" font-weight="bold">RAG Book Assistant</text>
+      <text x="24" y="138" fill="#384d66" font-size="26">Search across PDF books</text>
+      <text x="24" y="181" fill="#ab4b08" font-family="monospace" font-size="22">ChromaDB + Mistral</text>
+    </g>
+  </g>
+</svg>
