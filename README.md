@@ -5,7 +5,7 @@
 <p><sub>DEVELOPER PROFILE &nbsp;·&nbsp; <a href="https://github.com/Surya1087">@Surya1087</a> &nbsp;·&nbsp; Pune, India</sub></p>
 <h1>Surya Pratap Singh</h1>
 <h2>AI/ML &amp; Full-Stack Developer</h2>
-<p>I’m a final-year IT student. I build tools that let people check an AI answer against a PDF or see why a model flagged a customer as likely to leave.</p>
+<p>I’m a final-year Information Technology student. I build tools that show the source behind an AI answer or explain why a model predicts a customer will leave.</p>
 <p><strong>🟢 Open to remote internships and freelance work</strong></p>
 <p><a href="https://surya-pratap-singh-portfolio-woad.vercel.app/">Portfolio</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/surya6d6/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:suryaujjain8@gmail.com">Email</a> &nbsp;·&nbsp; <a href="https://github.com/Surya1087?tab=repositories">Repositories</a></p>
 </td>
@@ -21,20 +21,20 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top">
-<h3>Education</h3>
-<p><strong>B.E. in Information Technology</strong><br />Dr. D. Y. Patil Institute of Technology, Pune</p>
+<h3>Degree</h3>
+<p><strong>B.E. in IT</strong><br /><sub>Dr. D. Y. Patil Institute of Technology, Pune</sub></p>
 <sub>2023–2027 · CGPA 8.80/10</sub>
 </td>
 <td width="34%" valign="top">
-<h3>Experience</h3>
-<p><strong>Data Science Intern</strong><br />Prodigy Infotech</p>
-<p>Compared five churn models and built a Streamlit dashboard.</p>
+<h3>Work</h3>
+<p><strong>Data Science Intern</strong><br /><sub>Prodigy Infotech</sub></p>
+<p><sub>Tested five churn models and built a Streamlit dashboard.</sub></p>
 <sub>Jan–Feb 2026</sub>
 </td>
 <td width="33%" valign="top">
-<h3>Certifications</h3>
-<p><strong>NPTEL</strong><br />Cloud Computing</p>
-<p><strong>Anthropic</strong><br />Claude 101 · AI Fluency</p>
+<h3>Courses</h3>
+<p><strong>NPTEL</strong><br /><sub>Cloud Computing</sub></p>
+<p><strong>Anthropic</strong><br /><sub>Claude 101 · AI Fluency</sub></p>
 </td>
 </tr>
 </table>
@@ -44,9 +44,9 @@
 <table width="100%">
 <tr>
 <td width="215" align="center"><strong><a href="https://github.com/Surya1087/Leetcode">220+</a></strong><br /><sub>LeetCode problems</sub></td>
-<td width="215" align="center"><strong><a href="https://github.com/Surya1087/PolicyLens/tree/main/data">11</a></strong><br /><sub>PolicyLens sample brochures</sub></td>
-<td width="215" align="center"><strong><a href="https://github.com/Surya1087/customer-churn-prediction-analytics">7,043</a></strong><br /><sub>Telecom customer records</sub></td>
-<td width="215" align="center"><strong><a href="https://github.com/Surya1087/customer-churn-prediction-analytics/blob/main/models/metrics.json">0.850</a></strong><br /><sub>Churn model ROC-AUC (5-fold CV)</sub></td>
+<td width="215" align="center"><strong><a href="https://github.com/Surya1087/PolicyLens/tree/main/data">11</a></strong><br /><sub>Policy PDFs</sub></td>
+<td width="215" align="center"><strong><a href="https://github.com/Surya1087/customer-churn-prediction-analytics">7,043</a></strong><br /><sub>Telco records</sub></td>
+<td width="215" align="center"><strong><a href="https://github.com/Surya1087/customer-churn-prediction-analytics/blob/main/models/metrics.json">0.850</a></strong><br /><sub>Churn ROC-AUC (CV)</sub></td>
 </tr>
 </table>
 
@@ -69,9 +69,9 @@
 </td>
 <td width="42%" valign="middle">
 <h3><a href="https://github.com/Surya1087/PolicyLens">PolicyLens</a></h3>
-<p><em>How much room rent does my policy cover?</em> PolicyLens finds the limit and cites the exact PDF page so the reader can check the wording.</p>
+<p><em>How much room rent does my policy cover?</em> PolicyLens finds the limit and cites the exact PDF page.</p>
 <p><sub>Python · Streamlit · BM25 · MiniLM</sub></p>
-<p><a href="https://github.com/Surya1087/PolicyLens#try-it-with-a-sample">Follow the sample question →</a></p>
+<p><a href="https://github.com/Surya1087/PolicyLens#try-it-with-a-sample">See an example →</a></p>
 </td>
 </tr>
 </table>
@@ -80,17 +80,17 @@
 <tr>
 <td width="33%" valign="top">
 <h3><a href="https://github.com/Surya1087/Workit">Workit</a></h3>
-<p>Clients compare bids, chat with freelancers and approve work one milestone at a time.</p>
+<p>Clients post gigs, review bids and use live chat to agree on each stage of the work.</p>
 <sub>React · Express · Node.js · MongoDB · Socket.IO</sub>
 </td>
 <td width="34%" valign="top">
-<h3><a href="https://github.com/Surya1087/customer-churn-prediction-analytics">Customer Churn</a></h3>
-<p>Lowering the alert threshold flagged 78 more customers who left and 133 more who stayed. <a href="https://github.com/Surya1087/customer-churn-prediction-analytics#held-out-results">See the trade-off.</a></p>
+<h3><a href="https://github.com/Surya1087/customer-churn-prediction-analytics">Telco Churn</a></h3>
+<p>A lower cutoff caught 78 more people who left but also flagged 133 more who stayed. <a href="https://github.com/Surya1087/customer-churn-prediction-analytics#held-out-results">See results.</a></p>
 <sub>Python · XGBoost · SHAP · SQL</sub>
 </td>
 <td width="33%" valign="top">
-<h3><a href="https://github.com/Surya1087/RAG-Book-Assistant">RAG Book Assistant</a></h3>
-<p>Ask questions across several books. Mistral answers using passages the app retrieves from your PDFs.</p>
+<h3><a href="https://github.com/Surya1087/RAG-Book-Assistant">Book Q&amp;A</a></h3>
+<p>Ask about several books at once. Mistral uses text from your PDFs to answer.</p>
 <sub>Hugging Face · ChromaDB · Mistral</sub>
 </td>
 </tr>
@@ -138,7 +138,7 @@
 <p>Have an internship, freelance project or open-source idea in mind? I’d love to hear about it.</p>
 </td>
 <td width="38%" valign="middle" align="right">
-<a href="mailto:suryaujjain8@gmail.com">suryaujjain8@gmail.com</a><br />
+<a href="mailto:suryaujjain8@gmail.com">suryaujjain8<wbr />@gmail.com</a><br />
 <a href="https://www.linkedin.com/in/surya6d6/">LinkedIn</a> · <a href="https://surya-pratap-singh-portfolio-woad.vercel.app/">Portfolio</a><br />
 <a href="https://x.com/surya6d6">X</a> · <a href="https://www.instagram.com/surya6d6/">Instagram</a>
 </td>
